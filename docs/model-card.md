@@ -25,6 +25,12 @@ Missing values are imputed with the submitted cohort median; an entirely missing
 
 The repository includes a small synthetic labelled fixture. Its test is a regression check for implementation behavior, not a claim of production accuracy. The CLI reports precision, recall and F1 when an `is_anomaly` label column is supplied.
 
+The checked-in synthetic holdout report is [sample_evaluation_report.json](../data/sample_evaluation_report.json).
+On that fixture, precision, recall and F1 are all `1.0` across contamination values
+`0.03`, `0.05`, `0.08`, `0.10` and `0.15`, with zero false positives and false
+negatives. These values demonstrate the evaluation implementation and synthetic
+separation only; they are not production performance evidence.
+
 Before operational use, evaluate against a representative, independently labelled historical dataset, review false positives and false negatives with domain experts, and choose thresholds based on the investigation capacity and impact of missed cases.
 
 ## Limitations and risks
