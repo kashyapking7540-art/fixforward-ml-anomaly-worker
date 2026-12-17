@@ -1,0 +1,93 @@
+{
+  "dataset": "sample_repair_operations.csv",
+  "dataset_sha256": "fae4bcddf13d4713f39611e69cac8b429bd0d0a91371732c7e42ea9ab2546372",
+  "records": 20,
+  "label_counts": {
+    "normal": 18,
+    "anomaly": 2
+  },
+  "evaluation_method": "unsupervised cohort-relative evaluation on a preselected labelled holdout cohort; labels are used only for metrics",
+  "synthetic_data_warning": "Metrics from synthetic fixtures are regression checks, not production performance evidence.",
+  "reports": [
+    {
+      "contamination": 0.03,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": {
+        "true_negative": 18,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_positive": 2
+      },
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "false_positive_record_ids": [],
+      "false_negative_record_ids": []
+    },
+    {
+      "contamination": 0.05,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": {
+        "true_negative": 18,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_positive": 2
+      },
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "false_positive_record_ids": [],
+      "false_negative_record_ids": []
+    },
+    {
+      "contamination": 0.08,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": {
+        "true_negative": 18,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_positive": 2
+      },
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "false_positive_record_ids": [],
+      "false_negative_record_ids": []
+    },
+    {
+      "contamination": 0.1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": {
+        "true_negative": 18,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_positive": 2
+      },
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "false_positive_record_ids": [],
+      "false_negative_record_ids": []
+    },
+    {
+      "contamination": 0.15,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": {
+        "true_negative": 18,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_positive": 2
+      },
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "false_positive_record_ids": [],
+      "false_negative_record_ids": []
+    }
+  ]
+}
